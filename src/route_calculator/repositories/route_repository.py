@@ -25,6 +25,20 @@ class RouteRepository:
             final_average_seconds=row["final_average_seconds"],
         )
 
+    def exists_by_route_number(self, route_number: str) -> bool:
+        with self.database.connect() as connection:
+            row = connection.execute(
+                """
+                SELECT 1
+                FROM routes
+                WHERE TRIM(LOWER(route_number)) = TRIM(LOWER(?))
+                LIMIT 1
+                """,
+                (route_number.strip(),),
+            ).fetchone()
+
+        return row is not None
+
     def create(self, route: Route) -> Route:
         with self.database.connect() as connection:
             cursor = connection.execute(
@@ -43,6 +57,7 @@ class RouteRepository:
                 ),
             )
             route.id = cursor.lastrowid
+
         return route
 
     def update(self, route: Route) -> None:
