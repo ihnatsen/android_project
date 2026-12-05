@@ -1,0 +1,624 @@
+Date/Time:       2026-12-05 13:44:27 
+Command line:    D:\android_project\.venv\Scripts\briefcase run android
+
+OS Release:      Windows 10
+OS Version:      10.0.19045
+Architecture:    AMD64
+Platform:        Windows-10-10.0.19045-SP0
+
+Python exe:      D:\android_project\.venv\Scripts\python.exe
+Python version:  3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]
+Virtual env:     True
+Conda env:       False
+
+Briefcase:       0.4.7
+Target platform: android
+Target format:   gradle
+
+Environment Variables:
+	ALLUSERSPROFILE=C:\ProgramData
+	APPDATA=C:\Users\ivani\AppData\Roaming
+	COMMONPROGRAMFILES=C:\Program Files\Common Files
+	COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+	COMMONPROGRAMW6432=C:\Program Files\Common Files
+	COMPUTERNAME=DESKTOP-KVR6U6T
+	COMSPEC=C:\WINDOWS\system32\cmd.exe
+	DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+	FIG_TERM=1
+	FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+	FPS_BROWSER_USER_PROFILE_STRING=Default
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\ivani
+	INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED=1
+	LOCALAPPDATA=C:\Users\ivani\AppData\Local
+	LOGONSERVER=\\DESKTOP-KVR6U6T
+	NUMBER_OF_PROCESSORS=4
+	ONEDRIVE=C:\Users\ivani\OneDrive
+	OS=Windows_NT
+	PATH=D:\android_project\.venv/Scripts;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\ivani\AppData\Local\Programs\Python\Launcher\;C:\Users\ivani\AppData\Local\Programs\Python\Launcher\C:\Users\ivani\AppData\Local\Programs\Python\Python314C:\Users\ivani\AppData\Local\Programs\Python\Python314\Scripts
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+	PKG_CONFIG_PATH=D:\android_project\.venv\lib\pkgconfig;
+	PROCESSOR_ARCHITECTURE=AMD64
+	PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+	PROCESSOR_LEVEL=6
+	PROCESSOR_REVISION=8e09
+	PROCESS_LAUNCHED_BY_CW=1
+	PROCESS_LAUNCHED_BY_Q=1
+	PROGRAMDATA=C:\ProgramData
+	PROGRAMFILES=C:\Program Files
+	PROGRAMFILES(X86)=C:\Program Files (x86)
+	PROGRAMW6432=C:\Program Files
+	PSEXECUTIONPOLICYPREFERENCE=Bypass
+	PSMODULEPATH=C:\Users\ivani\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+	PUBLIC=C:\Users\Public
+	PYTHON=C:\Users\ivani\AppData\Local\Programs\Python\Python314
+	SESSIONNAME=Console
+	SYSTEMDRIVE=C:
+	SYSTEMROOT=C:\WINDOWS
+	TEMP=C:\Users\ivani\AppData\Local\Temp
+	TERMINAL_EMULATOR=JetBrains-JediTerm
+	TERM_SESSION_ID=85f3ed7f-1531-426b-ab95-17d6010dfd54
+	TMP=C:\Users\ivani\AppData\Local\Temp
+	USERDOMAIN=DESKTOP-KVR6U6T
+	USERDOMAIN_ROAMINGPROFILE=DESKTOP-KVR6U6T
+	USERNAME=ivani
+	USERPROFILE=C:\Users\ivani
+	VIRTUAL_ENV=D:\android_project\.venv
+	VIRTUAL_ENV_PROMPT=.venv
+	WINDIR=C:\WINDOWS
+	ZES_ENABLE_SYSMAN=1
+	__JETBRAINS_INTELLIJ_ASK_PSREADLINE_UPDATE=true
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_IDE_NAME=PyCharm
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_TEXT_LINE_1={0} Your PSReadLine module version ({1}) is outdated, which may cause the problem with black lines across the terminal screen:
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_TEXT_LINE_2=Install the latest version by running: {0}
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_TEXT_LINE_3=After the installation, open a new terminal tab.
+
+pyproject.toml:
+[build-system]
+requires = ["briefcase"]
+build-backend = "briefcase.integrations.pip._backend"
+
+[tool.briefcase]
+project_name = "Route Calculator"
+bundle = "com.example"
+version = "0.1.0"
+url = "https://example.com/route-calculator"
+license = "MIT"
+author = "Your Name"
+author_email = "you@example.com"
+
+[tool.briefcase.app.route_calculator]
+formal_name = "Route Calculator"
+description = "Расчёт среднего доступного времени на клиента по рейсам"
+long_description = """
+Простое приложение для учёта рейсов, количества клиентов и доступного времени.
+"""
+sources = ["src/route_calculator"]
+requires = [
+    "toga>=0.5.0",
+]
+
+[tool.briefcase.app.route_calculator.android]
+# Briefcase добавляет Android backend при создании Android-проекта.
+
+Briefcase Log:
+[13:38:43]                                                                                                                                                            console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                       WARNING: Invalid project name                        **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             'Route Calculator' is not a valid PEP 621 project name and cannot be                                                                                     console.py:367
+             normalized. Briefcase currently accepts invalid `project_name` values in the                                                                             console.py:367
+             `[tool.briefcase]` configuration, but this may become an error in a future                                                                               console.py:367
+             version.                                                                                                                                                 console.py:367
+                                                                                                                                                                      console.py:367
+             Update `project_name` to a valid PEP 621 project name.                                                                                                   console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+           Using JDK at C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                                java.py:273
+           Using Android SDK at C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                            android_sdk.py:389
+           Android emulator is already installed.                                                                                                                 android_sdk.py:663
+                                                                                                                                                                       gradle.py:375
+           [route_calculator] Updating app metadata...                                                                                                                 gradle.py:375
+           Setting main module... started                                                                                                                              gradle.py:340
+           Setting main module... done                                                                                                                                 gradle.py:340
+           Setting packages to extract... started                                                                                                                      gradle.py:352
+           Setting packages to extract... done                                                                                                                         gradle.py:352
+                                                                                                                                                                       gradle.py:378
+           [route_calculator] Building Android APK...                                                                                                                  gradle.py:378
+           Building... started                                                                                                                                         gradle.py:379
+           Android emulator is already installed.                                                                                                                 android_sdk.py:663
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'D:\android_project\route_calculator\build\route_calculator\android\gradle\gradlew.bat' --console plain assembleDebug                           subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator\build\route_calculator\android\gradle                                                                       subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[13:38:45] Reusing configuration cache.                                                                                                                            subprocess.py:196
+           > Task :app:preBuild UP-TO-DATE                                                                                                                         subprocess.py:196
+           > Task :app:preDebugBuild UP-TO-DATE                                                                                                                    subprocess.py:196
+           > Task :app:generateDebugAssets UP-TO-DATE                                                                                                              subprocess.py:196
+           > Task :app:generateDebugPythonMiscAssets UP-TO-DATE                                                                                                    subprocess.py:196
+           > Task :app:processDebugNavigationResources UP-TO-DATE                                                                                                  subprocess.py:196
+           > Task :app:javaPreCompileDebug UP-TO-DATE                                                                                                              subprocess.py:196
+           > Task :app:generateDebugResources UP-TO-DATE                                                                                                           subprocess.py:196
+           > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE                                                                                                     subprocess.py:196
+           > Task :app:packageDebugResources UP-TO-DATE                                                                                                            subprocess.py:196
+           > Task :app:generateDebugGlobalSynthetics UP-TO-DATE                                                                                                    subprocess.py:196
+           > Task :app:parseDebugLocalResources UP-TO-DATE                                                                                                         subprocess.py:196
+           > Task :app:checkDebugDuplicateClasses UP-TO-DATE                                                                                                       subprocess.py:196
+           > Task :app:mergeLibDexDebug UP-TO-DATE                                                                                                                 subprocess.py:196
+           > Task :app:desugarDebugFileDependencies UP-TO-DATE                                                                                                     subprocess.py:196
+           > Task :app:checkDebugAarMetadata UP-TO-DATE                                                                                                            subprocess.py:196
+           > Task :app:mergeExtDexDebug UP-TO-DATE                                                                                                                 subprocess.py:196
+           > Task :app:generateDebugRFile UP-TO-DATE                                                                                                               subprocess.py:196
+           > Task :app:mapDebugSourceSetPaths UP-TO-DATE                                                                                                           subprocess.py:196
+           > Task :app:createDebugCompatibleScreenManifests UP-TO-DATE                                                                                             subprocess.py:196
+           > Task :app:compileDebugNavigationResources UP-TO-DATE                                                                                                  subprocess.py:196
+           > Task :app:extractDeepLinksDebug UP-TO-DATE                                                                                                            subprocess.py:196
+           > Task :app:generateDebugPythonJniLibs UP-TO-DATE                                                                                                       subprocess.py:196
+           > Task :app:processDebugMainManifest UP-TO-DATE                                                                                                         subprocess.py:196
+           > Task :app:processDebugManifest UP-TO-DATE                                                                                                             subprocess.py:196
+           > Task :app:processDebugManifestForPackage UP-TO-DATE                                                                                                   subprocess.py:196
+           > Task :app:mergeDebugResources UP-TO-DATE                                                                                                              subprocess.py:196
+           > Task :app:validateSigningDebug UP-TO-DATE                                                                                                             subprocess.py:196
+           > Task :app:writeDebugAppMetadata UP-TO-DATE                                                                                                            subprocess.py:196
+           > Task :app:writeDebugSigningConfigVersions UP-TO-DATE                                                                                                  subprocess.py:196
+           > Task :app:mergeDebugJniLibFolders UP-TO-DATE                                                                                                          subprocess.py:196
+           > Task :app:processDebugResources UP-TO-DATE                                                                                                            subprocess.py:196
+           > Task :app:mergeDebugNativeLibs UP-TO-DATE                                                                                                             subprocess.py:196
+           > Task :app:stripDebugDebugSymbols UP-TO-DATE                                                                                                           subprocess.py:196
+           > Task :app:findDebugPythonCommand                                                                                                                      subprocess.py:196
+           > Task :app:extractDebugPythonBuildPackages UP-TO-DATE                                                                                                  subprocess.py:196
+           > Task :app:installDebugPythonRequirements UP-TO-DATE                                                                                                   subprocess.py:196
+           > Task :app:mergeDebugPythonSources UP-TO-DATE                                                                                                          subprocess.py:196
+           > Task :app:generateDebugPythonRequirementsAssets UP-TO-DATE                                                                                            subprocess.py:196
+           > Task :app:generateDebugPythonProxies UP-TO-DATE                                                                                                       subprocess.py:196
+           > Task :app:generateDebugPythonSourceAssets UP-TO-DATE                                                                                                  subprocess.py:196
+           > Task :app:compileDebugKotlin NO-SOURCE                                                                                                                subprocess.py:196
+           > Task :app:generateDebugPythonBuildAssets UP-TO-DATE                                                                                                   subprocess.py:196
+           > Task :app:processDebugJavaRes NO-SOURCE                                                                                                               subprocess.py:196
+           > Task :app:mergeDebugAssets UP-TO-DATE                                                                                                                 subprocess.py:196
+           > Task :app:compileDebugJavaWithJavac UP-TO-DATE                                                                                                        subprocess.py:196
+           > Task :app:compressDebugAssets UP-TO-DATE                                                                                                              subprocess.py:196
+           > Task :app:dexBuilderDebug UP-TO-DATE                                                                                                                  subprocess.py:196
+           > Task :app:mergeProjectDexDebug UP-TO-DATE                                                                                                             subprocess.py:196
+           > Task :app:mergeDebugJavaResource UP-TO-DATE                                                                                                           subprocess.py:196
+[13:38:46] > Task :app:packageDebug                                                                                                                                subprocess.py:196
+           > Task :app:assembleDebug                                                                                                                               subprocess.py:196
+           > Task :app:createDebugApkListingFileRedirect UP-TO-DATE                                                                                                subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           BUILD SUCCESSFUL in 2s                                                                                                                                  subprocess.py:196
+           45 actionable tasks: 2 executed, 43 up-to-date                                                                                                          subprocess.py:196
+           Configuration cache entry reused.                                                                                                                       subprocess.py:196
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Building... done                                                                                                                                            gradle.py:379
+                                                                                                                                                                         build.py:96
+           [route_calculator] Built build\route_calculator\android\gradle\app\build\outputs\apk\debug\app-debug.apk                                                      build.py:96
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' devices -l                                      subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+[13:38:48] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     List of devices attached                                                                                                                        subprocess.py:845
+           >>>     9acbe608               unauthorized transport_id:2                                                                                              subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' -s 9acbe608 emu avd name                        subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Return code: 1                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\emulator\emulator.exe' -list-avds                                       subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+[13:38:49] >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                  android_sdk.py:822
+           [android_sdk] Obtaining pixel_7_pro device skin...                                                                                                     android_sdk.py:822
+[13:38:50] Downloading mirror-goog-studio-main-artwork-resources-device-art-resources-pixel_7_pro.tar.gz...                                                              file.py:357
+           Installing device skin... started                                                                                                                      android_sdk.py:838
+           Installing device skin... done                                                                                                                         android_sdk.py:838
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\19.0\bin\sdkmanager.bat' --list_installed                 subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[13:38:55] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use    subprocess.py:845
+           versions of Android Studio and the command-line tools that were released at different times.                                                                             
+           >>>     Loading package information...                                                                                                                  subprocess.py:845
+           >>>     Loading local repository...                                                                                                                     subprocess.py:845
+           >>>     [=========                              ] 25% Loading local repository...                                                                       subprocess.py:845
+           >>>     [=========                              ] 25% Fetch remote repository...                                                                        subprocess.py:845
+           >>>     [=======================================] 100% Fetch remote repository...                                                                       subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>>     Installed packages:                                                                                                                             subprocess.py:845
+           >>>       Path                 | Version | Description                | Location                                                                        subprocess.py:845
+           >>>       -------              | ------- | -------                    | -------                                                                         subprocess.py:845
+           >>>       build-tools;36.0.0   | 36.0.0  | Android SDK Build-Tools 36 | build-tools\36.0.0                                                              subprocess.py:845
+           >>>       emulator             | 37.3.10 | Android Emulator           | emulator                                                                        subprocess.py:845
+           >>>       platform-tools       | 37.0.3  | Android SDK Platform-Tools | platform-tools                                                                  subprocess.py:845
+           >>>       platforms;android-36 | 2       | Android SDK Platform 36    | platforms\android-36                                                            subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                  android_sdk.py:791
+           [android_sdk] Downloading the 'system-images;android-31;default;x86_64' Android system image...                                                        android_sdk.py:791
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\19.0\bin\sdkmanager.bat'                                  subprocess.py:845
+           'system-images;android-31;default;x86_64'                                                                                                                                
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[13:44:10] >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Creating Android emulator beePhone-31... started                                                                                                      android_sdk.py:1221
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\19.0\bin\avdmanager.bat' --verbose create avd --name      subprocess.py:845
+           beePhone-31 --abi x86_64 --package 'system-images;android-31;default;x86_64' --device pixel                                                                              
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+           >>>     XDG_CONFIG_HOME=None                                                                                                                            subprocess.py:845
+[13:44:13] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     Loading local repository...                                                                                                                     subprocess.py:845
+           >>>     Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use    subprocess.py:845
+           versions of Android Studio and the command-line tools that were released at different times.                                                                             
+           >>>     [=========                              ] 25% Loading local repository...                                                                       subprocess.py:845
+           >>>     [=========                              ] 25% Fetch remote repository...                                                                        subprocess.py:845
+           >>>     [=======================================] 100% Fetch remote repository...                                                                       subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Creating Android emulator beePhone-31... done                                                                                                         android_sdk.py:1221
+           Adding extra device configuration... started                                                                                                          android_sdk.py:1249
+           Adding extra device configuration... done                                                                                                             android_sdk.py:1249
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\19.0\bin\sdkmanager.bat' --list_installed                 subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[13:44:15] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use    subprocess.py:845
+           versions of Android Studio and the command-line tools that were released at different times.                                                                             
+           >>>     Loading package information...                                                                                                                  subprocess.py:845
+           >>>     Loading local repository...                                                                                                                     subprocess.py:845
+           >>>     [=========                              ] 25% Loading local repository...                                                                       subprocess.py:845
+           >>>     [=========                              ] 25% Fetch remote repository...                                                                        subprocess.py:845
+           >>>     [=======================================] 100% Fetch remote repository...                                                                       subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>>     Installed packages:                                                                                                                             subprocess.py:845
+           >>>       Path                                    | Version | Description                    | Location                                                 subprocess.py:845
+           >>>       -------                                 | ------- | -------                        | -------                                                  subprocess.py:845
+           >>>       build-tools;36.0.0                      | 36.0.0  | Android SDK Build-Tools 36     | build-tools\36.0.0                                       subprocess.py:845
+           >>>       emulator                                | 37.3.10 | Android Emulator               | emulator                                                 subprocess.py:845
+           >>>       platform-tools                          | 37.0.3  | Android SDK Platform-Tools     | platform-tools                                           subprocess.py:845
+           >>>       platforms;android-36                    | 2       | Android SDK Platform 36        | platforms\android-36                                     subprocess.py:845
+           >>>       system-images;android-31;default;x86_64 | 5       | Intel x86_64 Atom System Image | system-images\android-31\default\x86_64                  subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Device skin 'pixel_7_pro' already exists.                                                                                                              android_sdk.py:819
+                                                                                                                                                                       gradle.py:508
+           [route_calculator] Starting emulator beePhone-31...                                                                                                         gradle.py:508
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\emulator\emulator.exe' -list-avds                                       subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     beePhone-31                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\emulator\emulator.exe' @beePhone-31 -dns-server 8.8.8.8                 subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+           Starting emulator... started                                                                                                                          android_sdk.py:1380
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' devices -l                                      subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     List of devices attached                                                                                                                        subprocess.py:845
+           >>>     9acbe608               unauthorized transport_id:2                                                                                              subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+[13:44:17]                                                                                                                                                         subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' devices -l                                      subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     List of devices attached                                                                                                                        subprocess.py:845
+           >>>     9acbe608               unauthorized transport_id:2                                                                                              subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+[13:44:19]                                                                                                                                                         subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' devices -l                                      subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     List of devices attached                                                                                                                        subprocess.py:845
+           >>>     9acbe608               unauthorized transport_id:2                                                                                              subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+[13:44:21]                                                                                                                                                         subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' devices -l                                      subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     List of devices attached                                                                                                                        subprocess.py:845
+           >>>     9acbe608               unauthorized transport_id:2                                                                                              subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+[13:44:23] Starting emulator... errored                                                                                                                          android_sdk.py:1380
+                                                                                                                                                                 android_sdk.py:1427
+           [android_sdk] Emulator output log for startup failure                                                                                                 android_sdk.py:1427
+           INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)                                                                        android_sdk.py:1431
+           INFO         | Graphics backend: gfxstream                                                                                                            android_sdk.py:1431
+           INFO         | Found systemPath C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\system-images\android-31\default\x86_64\       android_sdk.py:1431
+           INFO         | Saving last run QEMU version for the AVD to 2                                                                                          android_sdk.py:1431
+           WARNING      | Please update the emulator to one that supports the feature(s): Vulkan                                                                 android_sdk.py:1431
+           INFO         | Guest GLES Driver: Auto (ext controls)                                                                                                 android_sdk.py:1431
+           INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'GeForce MX130', type: VK_PHYSICAL_DEVICE_TYPE_DISCRETE_GPU,      android_sdk.py:1431
+           apiVersion: 1.2.155, driverVersion: 461.72                                                                                                                               
+                                                                                                                                                                 android_sdk.py:1431
+           INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'Intel(R) HD Graphics 620', type:                                 android_sdk.py:1431
+           VK_PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU, apiVersion: 1.3.215, driverVersion: 0.404.2140                                                                                   
+                                                                                                                                                                 android_sdk.py:1431
+           WARNING      | hasSufficientHostVulkanDriver: unsupported driver version (461.72.0, min required: 553.35.0, vendor: NVIDIA GeForce MX130).            android_sdk.py:1431
+           INFO         | Host Vulkan driver is not supported.                                                                                                   android_sdk.py:1431
+           INFO         | emuglConfig_init: vulkan_mode_selected:lavapipe gles_mode_selected:swiftshader                                                         android_sdk.py:1431
+           INFO         | Checking system compatibility:                                                                                                         android_sdk.py:1431
+           INFO         |   Checking: hasCompatibleHypervisor                                                                                                    android_sdk.py:1431
+           INFO         |      Ok: Hypervisor compatibility to run avd: `beePhone-31` are met                                                                    android_sdk.py:1431
+           INFO         |   Checking: hasSufficientSystem                                                                                                        android_sdk.py:1431
+           INFO         |      Ok: System requirements to run avd: `beePhone-31` are met                                                                         android_sdk.py:1431
+           INFO         |   Checking: hasSufficientHwGpu                                                                                                         android_sdk.py:1431
+           INFO         |      Ok: Hardware GPU compatibility checks are not required                                                                            android_sdk.py:1431
+           INFO         |   Checking: hasSufficientDiskSpace                                                                                                     android_sdk.py:1431
+           INFO         |      Ok: Disk space requirements to run avd: `beePhone-31` are met                                                                     android_sdk.py:1431
+           WARNING      | Failed to process .ini file C:\Users\ivani\.android\avd\..\avd\beePhone-31.avd\quickbootChoice.ini for reading.                        android_sdk.py:1431
+           FATAL        | Not enough space to create userdata partition. Available: 2589.21 MB at C:\Users\ivani\.android\avd\..\avd\beePhone-31.avd, need       android_sdk.py:1431
+           7372.80 MB.                                                                                                                                                              
+                                                                                                                                                                      __main__.py:42
+           Android emulator was unable to start!                                                                                                                      __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           Review the emulator output above for:                                                                                                                      __main__.py:43
+            - Troubleshooting or resolution steps such as enabling hardware acceleration                                                                              __main__.py:43
+            - Other errors or warnings that may be suggesting the cause of the startup failure                                                                        __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           Ensure your Android SDK is up-to-date by running:                                                                                                          __main__.py:43
+                                                                                                                                                                      __main__.py:43
+             $ briefcase upgrade android_sdk                                                                                                                          __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           To review Google's general troubleshooting steps for the emulator, visit:                                                                                  __main__.py:43
+                                                                                                                                                                      __main__.py:43
+             https://developer.android.com/studio/run/emulator-troubleshooting                                                                                        __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           You can also start the emulator manually by running:                                                                                                       __main__.py:43
+                                                                                                                                                                      __main__.py:43
+             $ C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\emulator\emulator.exe "@beePhone-31" -dns-server 8.8.8.8                        __main__.py:43
+           Saving log... started                                                                                                                                      console.py:566
+
+Main thread traceback:
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ D:\android_project\.venv\Lib\site-packages\briefcase\__main__.py:27 in main                                                                                                      │
+│                                                                                                                                                                                  │
+│   24 │   │   │   Path.cwd() / "pyproject.toml",                                                                                                                                  │
+│   25 │   │   │   overrides=overrides,                                                                                                                                            │
+│   26 │   │   )                                                                                                                                                                   │
+│ ❱ 27 │   │   command(**options)                                                                                                                                                  │
+│   28 │   except HelpText as e:                                                                                                                                                   │
+│   29 │   │   console.info()                                                                                                                                                      │
+│   30 │   │   console.info(str(e))                                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────────────────────────────╮ │
+│ │       command = <briefcase.platforms.android.gradle.GradleRunCommand object at 0x000002494F741400>                                                                           │ │
+│ │       console = <briefcase.console.Console object at 0x000002494F5EB8C0>                                                                                                     │ │
+│ │             e = BriefcaseCommandError('Android emulator was unable to start!\n\nReview the emulator output above for:\n - Troubleshooting or resolution steps such as        │ │
+│ │                 enabling hardware acceleration\n - Other errors or warnings that may be suggesting the cause of the startup failure\n\nEnsure your Android SDK is up-to-date │ │
+│ │                 by running:\n\n  $ briefcase upgrade android_sdk\n\nTo review Google\'s general troubleshooting steps for the emulator, visit:\n\n                           │ │
+│ │                 https://developer.android.com/studio/run/emulator-troubleshooting\n\nYou can also start the emulator manually by running:\n\n  $                             │ │
+│ │                 C:\\Users\\ivani\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk\\emulator\\emulator.exe "@beePhone-31" -dns-server 8.8.8.8\n')               │ │
+│ │ extra_cmdline = []                                                                                                                                                           │ │
+│ │       options = {                                                                                                                                                            │ │
+│ │                 │   'appname': None,                                                                                                                                         │ │
+│ │                 │   'update': False,                                                                                                                                         │ │
+│ │                 │   'update_requirements': False,                                                                                                                            │ │
+│ │                 │   'update_support': False,                                                                                                                                 │ │
+│ │                 │   'update_stub': False,                                                                                                                                    │ │
+│ │                 │   'update_resources': False,                                                                                                                               │ │
+│ │                 │   'no_update': False,                                                                                                                                      │ │
+│ │                 │   'test_mode': False,                                                                                                                                      │ │
+│ │                 │   'debugger': None,                                                                                                                                        │ │
+│ │                 │   'debugger_host': 'localhost',                                                                                                                            │ │
+│ │                 │   ... +8                                                                                                                                                   │ │
+│ │                 }                                                                                                                                                            │ │
+│ │     overrides = {}                                                                                                                                                           │ │
+│ │        result = 200                                                                                                                                                          │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\commands\run.py:425 in __call__                                                                                             │
+│                                                                                                                                                                                  │
+│   422 │   │   │   │   "(apps defining 'external_package_path') cannot be run."                                                                                                   │
+│   423 │   │   │   )                                                                                                                                                              │
+│   424 │   │                                                                                                                                                                      │
+│ ❱ 425 │   │   state = self.run_app(                                                                                                                                              │
+│   426 │   │   │   app,                                                                                                                                                           │
+│   427 │   │   │   passthrough=[] if passthrough is None else passthrough,                                                                                                        │
+│   428 │   │   │   **full_options(state, options),                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭───────────────────────────────────────────────────────────────────────── locals ─────────────────────────────────────────────────────────────────────────╮                     │
+│ │                 app = <com.example.route-calculator v0.1.0 FinalizedAppConfig>                                                                           │                     │
+│ │             appname = None                                                                                                                               │                     │
+│ │            debugger = None                                                                                                                               │                     │
+│ │       debugger_host = 'localhost'                                                                                                                        │                     │
+│ │       debugger_port = 5678                                                                                                                               │                     │
+│ │           exec_file = WindowsPath('D:/android_project/route_calculator/build/route_calculator/android/gradle/app/build/outputs/apk/debug/app-debug.apk') │                     │
+│ │           finalized = {'route_calculator': <com.example.route-calculator v0.1.0 FinalizedAppConfig>}                                                     │                     │
+│ │           no_update = False                                                                                                                              │                     │
+│ │             options = {                                                                                                                                  │                     │
+│ │                       │   'device_or_avd': 'auto',                                                                                                       │                     │
+│ │                       │   'extra_emulator_args': None,                                                                                                   │                     │
+│ │                       │   'shutdown_on_exit': False,                                                                                                     │                     │
+│ │                       │   'revoke_permissions': None,                                                                                                    │                     │
+│ │                       │   'forward_ports': None,                                                                                                         │                     │
+│ │                       │   'reverse_ports': None                                                                                                          │                     │
+│ │                       }                                                                                                                                  │                     │
+│ │         passthrough = []                                                                                                                                 │                     │
+│ │                self = <briefcase.platforms.android.gradle.GradleRunCommand object at 0x000002494F741400>                                                 │                     │
+│ │               state = None                                                                                                                               │                     │
+│ │       template_file = WindowsPath('D:/android_project/route_calculator/build/route_calculator/android/gradle')                                           │                     │
+│ │           test_mode = False                                                                                                                              │                     │
+│ │              update = False                                                                                                                              │                     │
+│ │ update_requirements = False                                                                                                                              │                     │
+│ │    update_resources = False                                                                                                                              │                     │
+│ │         update_stub = False                                                                                                                              │                     │
+│ │      update_support = False                                                                                                                              │                     │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                     │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\platforms\android\gradle.py:509 in run_app                                                                                  │
+│                                                                                                                                                                                  │
+│   506 │   │   │   else:                                                                                                                                                          │
+│   507 │   │   │   │   extra = ""                                                                                                                                                 │
+│   508 │   │   │   self.console.info(f"Starting emulator {avd}{extra}...", prefix=app.app_name)                                                                                   │
+│ ❱ 509 │   │   │   device, name = self.tools.android_sdk.start_emulator(                                                                                                          │
+│   510 │   │   │   │   avd, extra_emulator_args                                                                                                                                   │
+│   511 │   │   │   )                                                                                                                                                              │
+│   512                                                                                                                                                                            │
+│                                                                                                                                                                                  │
+│ ╭───────────────────────────────────────────────── locals ─────────────────────────────────────────────────╮                                                                     │
+│ │                 app = <com.example.route-calculator v0.1.0 FinalizedAppConfig>                           │                                                                     │
+│ │                 avd = 'beePhone-31'                                                                      │                                                                     │
+│ │              device = None                                                                               │                                                                     │
+│ │       device_or_avd = 'auto'                                                                             │                                                                     │
+│ │               extra = ''                                                                                 │                                                                     │
+│ │ extra_emulator_args = None                                                                               │                                                                     │
+│ │       forward_ports = None                                                                               │                                                                     │
+│ │              kwargs = {}                                                                                 │                                                                     │
+│ │                name = '@beePhone-31 (emulator)'                                                          │                                                                     │
+│ │         passthrough = []                                                                                 │                                                                     │
+│ │       reverse_ports = None                                                                               │                                                                     │
+│ │  revoke_permissions = None                                                                               │                                                                     │
+│ │                self = <briefcase.platforms.android.gradle.GradleRunCommand object at 0x000002494F741400> │                                                                     │
+│ │    shutdown_on_exit = False                                                                              │                                                                     │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                     │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\integrations\android_sdk.py:1385 in start_emulator                                                                          │
+│                                                                                                                                                                                  │
+│   1382 │   │   │   │   known_devices = set()                                                                                                                                     │
+│   1383 │   │   │   │   while adb is None:                                                                                                                                        │
+│   1384 │   │   │   │   │   if emulator_popen.poll() is not None:                                                                                                                 │
+│ ❱ 1385 │   │   │   │   │   │   raise BriefcaseCommandError(                                                                                                                      │
+│   1386 │   │   │   │   │   │   │   failed_startup_error_msg.format(                                                                                                              │
+│   1387 │   │   │   │   │   │   │   │   prologue="Android emulator was unable to start!"                                                                                          │
+│   1388 │   │   │   │   │   │   │   )                                                                                                                                             │
+│                                                                                                                                                                                  │
+│ ╭──────────────────────────────────────────────────────────── locals ────────────────────────────────────────────────────────────╮                                               │
+│ │                      adb = None                                                                                                │                                               │
+│ │                      avd = 'beePhone-31'                                                                                       │                                               │
+│ │                  details = {'name': 'Device not available for development (unauthorized transport_id:2)', 'authorized': False} │                                               │
+│ │                   device = '9acbe608'                                                                                          │                                               │
+│ │         emulator_command = 'C:\\Users\\ivani\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk\\emulator\\'+47    │                                               │
+│ │           emulator_popen = <Popen: returncode: 1 args: ['C:\\Users\\ivani\\AppData\\Local\\BeeWare\\bri...>                    │                                               │
+│ │        emulator_streamer = <PopenOutputStreamer(Android emulator output streamer, stopped daemon 6432)>                        │                                               │
+│ │               extra_args = []                                                                                                  │                                               │
+│ │ failed_startup_error_msg = '{prologue}\n\nReview the emulator output above for:\n - Troubleshooting or resoluti'+549           │                                               │
+│ │        general_error_msg = '\nReview the emulator output above for:\n - Troubleshooting or resolution steps su'+538            │                                               │
+│ │               keep_alive = <briefcase.console.NotDeadYet object at 0x000002494FEF8160>                                         │                                               │
+│ │            known_devices = set()                                                                                               │                                               │
+│ │                     self = <briefcase.integrations.android_sdk.AndroidSDK object at 0x000002494F742900>                        │                                               │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+BriefcaseCommandError: Android emulator was unable to start!
+
+Review the emulator output above for:
+ - Troubleshooting or resolution steps such as enabling hardware acceleration
+ - Other errors or warnings that may be suggesting the cause of the startup failure
+
+Ensure your Android SDK is up-to-date by running:
+
+  $ briefcase upgrade android_sdk
+
+To review Google's general troubleshooting steps for the emulator, visit:
+
+  https://developer.android.com/studio/run/emulator-troubleshooting
+
+You can also start the emulator manually by running:
+
+  $ C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\emulator\emulator.exe "@beePhone-31" -dns-server 8.8.8.8
+
+[13:44:24] Collecting extra information for log... started                                                                                                            console.py:604
+                                                                                                                                                                      console.py:608
+           Extra information:                                                                                                                                         console.py:609
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\19.0\bin\sdkmanager.bat' --list_installed                 subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     D:\android_project\route_calculator                                                                                                             subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\ivani\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[13:44:27] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use    subprocess.py:845
+           versions of Android Studio and the command-line tools that were released at different times.                                                                             
+           >>>     Loading package information...                                                                                                                  subprocess.py:845
+           >>>     Loading local repository...                                                                                                                     subprocess.py:845
+           >>>     [=========                              ] 25% Loading local repository...                                                                       subprocess.py:845
+           >>>     [=========                              ] 25% Fetch remote repository...                                                                        subprocess.py:845
+           >>>     [=======================================] 100% Fetch remote repository...                                                                       subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>>     Installed packages:                                                                                                                             subprocess.py:845
+           >>>       Path                                    | Version | Description                    | Location                                                 subprocess.py:845
+           >>>       -------                                 | ------- | -------                        | -------                                                  subprocess.py:845
+           >>>       build-tools;36.0.0                      | 36.0.0  | Android SDK Build-Tools 36     | build-tools\36.0.0                                       subprocess.py:845
+           >>>       emulator                                | 37.3.10 | Android Emulator               | emulator                                                 subprocess.py:845
+           >>>       platform-tools                          | 37.0.3  | Android SDK Platform-Tools     | platform-tools                                           subprocess.py:845
+           >>>       platforms;android-36                    | 2       | Android SDK Platform 36        | platforms\android-36                                     subprocess.py:845
+           >>>       system-images;android-31;default;x86_64 | 5       | Intel x86_64 Atom System Image | system-images\android-31\default\x86_64                  subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Collecting extra information for log... done                                                                                                               console.py:604

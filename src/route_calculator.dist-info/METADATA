@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Briefcase-Version: 0.4.7
+Name: route_calculator
+Formal-Name: Route Calculator
+App-ID: com.example.route-calculator
+Version: 0.1.1
+Home-page: https://example.com/route-calculator
+Download-URL: https://example.com/route-calculator
+Author: Your Name
+Author-email: you@example.com
+Summary: Расчёт среднего доступного времени на клиента по рейсам

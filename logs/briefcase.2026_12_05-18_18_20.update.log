@@ -1,0 +1,404 @@
+Date/Time:       2026-12-05 18:18:20 
+Command line:    D:\android_project\.venv\Scripts\briefcase update android
+
+OS Release:      Windows 10
+OS Version:      10.0.19045
+Architecture:    AMD64
+Platform:        Windows-10-10.0.19045-SP0
+
+Python exe:      D:\android_project\.venv\Scripts\python.exe
+Python version:  3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]
+Virtual env:     True
+Conda env:       False
+
+Briefcase:       0.4.7
+Target platform: android
+Target format:   gradle
+
+Environment Variables:
+	ALLUSERSPROFILE=C:\ProgramData
+	APPDATA=C:\Users\ivani\AppData\Roaming
+	COMMONPROGRAMFILES=C:\Program Files\Common Files
+	COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+	COMMONPROGRAMW6432=C:\Program Files\Common Files
+	COMPUTERNAME=DESKTOP-KVR6U6T
+	COMSPEC=C:\WINDOWS\system32\cmd.exe
+	DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+	FIG_TERM=1
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\ivani
+	INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED=1
+	LOCALAPPDATA=C:\Users\ivani\AppData\Local
+	LOGONSERVER=\\DESKTOP-KVR6U6T
+	NUMBER_OF_PROCESSORS=4
+	ONEDRIVE=C:\Users\ivani\OneDrive
+	ONEDRIVECONSUMER=C:\Users\ivani\OneDrive
+	OS=Windows_NT
+	PATH=D:\android_project\.venv/Scripts;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\ivani\AppData\Local\Microsoft\WindowsApps;
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+	PKG_CONFIG_PATH=D:\android_project\.venv\lib\pkgconfig;
+	PROCESSOR_ARCHITECTURE=AMD64
+	PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 9, GenuineIntel
+	PROCESSOR_LEVEL=6
+	PROCESSOR_REVISION=8e09
+	PROCESS_LAUNCHED_BY_CW=1
+	PROCESS_LAUNCHED_BY_Q=1
+	PROGRAMDATA=C:\ProgramData
+	PROGRAMFILES=C:\Program Files
+	PROGRAMFILES(X86)=C:\Program Files (x86)
+	PROGRAMW6432=C:\Program Files
+	PSEXECUTIONPOLICYPREFERENCE=Bypass
+	PSMODULEPATH=C:\Users\ivani\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+	PUBLIC=C:\Users\Public
+	SESSIONNAME=Console
+	SYSTEMDRIVE=C:
+	SYSTEMROOT=C:\WINDOWS
+	TEMP=C:\Users\ivani\AppData\Local\Temp
+	TERMINAL_EMULATOR=JetBrains-JediTerm
+	TERM_SESSION_ID=939b52c0-0f7e-456b-8cc5-53a75db564e1
+	TMP=C:\Users\ivani\AppData\Local\Temp
+	USERDOMAIN=DESKTOP-KVR6U6T
+	USERDOMAIN_ROAMINGPROFILE=DESKTOP-KVR6U6T
+	USERNAME=ivani
+	USERPROFILE=C:\Users\ivani
+	VIRTUAL_ENV=D:\android_project\.venv
+	VIRTUAL_ENV_PROMPT=.venv
+	WINDIR=C:\WINDOWS
+	ZES_ENABLE_SYSMAN=1
+	__JETBRAINS_INTELLIJ_ASK_PSREADLINE_UPDATE=true
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_IDE_NAME=PyCharm
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_TEXT_LINE_1={0} Your PSReadLine module version ({1}) is outdated, which may cause the problem with black lines across the terminal screen:
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_TEXT_LINE_2=Install the latest version by running: {0}
+	__JETBRAINS_INTELLIJ_PSREADLINE__UPDATE_TEXT_LINE_3=After the installation, open a new terminal tab.
+
+pyproject.toml:
+[build-system]
+requires = ["briefcase"]
+build-backend = "briefcase.integrations.pip._backend"
+
+[tool.briefcase]
+project_name = "Route Calculator"
+bundle = "com.example"
+version = "0.1.1"
+url = "https://example.com/route-calculator"
+license = "MIT"
+author = "Your Name"
+author_email = "you@example.com"
+
+[tool.briefcase.app.route_calculator]
+formal_name = "Route Calculator"
+description = "Расчёт среднего доступного времени на клиента по рейсам"
+long_description = """
+Простое приложение для учёта рейсов, количества клиентов и доступного времени.
+"""
+sources = ["src/route_calculator"]
+requires = [
+    "toga>=0.5.0",
+]
+
+[tool.briefcase.app.route_calculator.android]
+# Briefcase добавляет Android backend при создании Android-проекта.
+
+Briefcase Log:
+[18:18:20]                                                                                                                                                            console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                       WARNING: Invalid project name                        **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             'Route Calculator' is not a valid PEP 621 project name and cannot be                                                                                     console.py:367
+             normalized. Briefcase currently accepts invalid `project_name` values in the                                                                             console.py:367
+             `[tool.briefcase]` configuration, but this may become an error in a future                                                                               console.py:367
+             version.                                                                                                                                                 console.py:367
+                                                                                                                                                                      console.py:367
+             Update `project_name` to a valid PEP 621 project name.                                                                                                   console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      __main__.py:42
+           Briefcase requires git, but it is not installed (or is not on your PATH). Visit:                                                                           __main__.py:43
+                                                                                                                                                                      __main__.py:43
+               https://git-scm.com/                                                                                                                                   __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           to download and install git manually.                                                                                                                      __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           If you have installed git recently and are still getting this error, you may                                                                               __main__.py:43
+           need to restart your terminal session.                                                                                                                     __main__.py:43
+           Saving log... started                                                                                                                                      console.py:566
+
+Main thread traceback:
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ D:\android_project\.venv\Lib\site-packages\git\__init__.py:296 in <module>                                                                                                       │
+│                                                                                                                                                                                  │
+│   293                                                                                                                                                                            │
+│   294                                                                                                                                                                            │
+│   295 try:                                                                                                                                                                       │
+│ ❱ 296 │   refresh()                                                                                                                                                              │
+│   297 except Exception as _exc:                                                                                                                                                  │
+│   298 │   raise ImportError(f"Failed to initialize: {_exc}") from _exc                                                                                                           │
+│   299                                                                                                                                                                            │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────╮                                                   │
+│ │           cmd = <module 'git.cmd' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\cmd.py'>                      │                                                   │
+│ │        compat = <module 'git.compat' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\compat.py'>                │                                                   │
+│ │        config = <module 'git.config' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\config.py'>                │                                                   │
+│ │            db = <module 'git.db' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\db.py'>                        │                                                   │
+│ │          diff = <module 'git.diff' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\diff.py'>                    │                                                   │
+│ │           exc = <module 'git.exc' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\exc.py'>                      │                                                   │
+│ │        GIT_OK = False                                                                                                      │                                                   │
+│ │         INDEX = <DiffConstants.INDEX: 2>                                                                                   │                                                   │
+│ │         index = <module 'git.index' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\index\\__init__.py'>        │                                                   │
+│ │          List = typing.List                                                                                                │                                                   │
+│ │     NULL_TREE = <DiffConstants.NULL_TREE: 1>                                                                               │                                                   │
+│ │       objects = <module 'git.objects' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\objects\\__init__.py'>    │                                                   │
+│ │      Optional = typing.Optional                                                                                            │                                                   │
+│ │      PathLike = str | ForwardRef('os.PathLike[str]')                                                                       │                                                   │
+│ │          refs = <module 'git.refs' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\refs\\__init__.py'>          │                                                   │
+│ │        remote = <module 'git.remote' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\remote.py'>                │                                                   │
+│ │          repo = <module 'git.repo' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\repo\\__init__.py'>          │                                                   │
+│ │      Sequence = typing.Sequence                                                                                            │                                                   │
+│ │         Tuple = typing.Tuple                                                                                               │                                                   │
+│ │ TYPE_CHECKING = False                                                                                                      │                                                   │
+│ │         types = <module 'git.types' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\types.py'>                  │                                                   │
+│ │      warnings = <module 'warnings' from 'C:\\Users\\ivani\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\warnings.py'> │                                                   │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                   │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\git\__init__.py:287 in refresh                                                                                                        │
+│                                                                                                                                                                                  │
+│   284 │   global GIT_OK                                                                        ╭── locals ───╮                                                                   │
+│   285 │   GIT_OK = False                                                                       │ path = None │                                                                   │
+│   286 │                                                                                        ╰─────────────╯                                                                   │
+│ ❱ 287 │   if not Git.refresh(path=path):                                                                                                                                         │
+│   288 │   │   return                                                                                                                                                             │
+│   289 │   if not FetchInfo.refresh():  # noqa: F405                                                                                                                              │
+│   290 │   │   return  # type: ignore[unreachable]                                                                                                                                │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\git\cmd.py:926 in refresh                                                                                                             │
+│                                                                                                                                                                                  │
+│    923 │   │   │   │   │   if mode in warn:                                                                                                                                      │
+│    924 │   │   │   │   │   │   _logger.critical(err)                                                                                                                             │
+│    925 │   │   │   │   │   else:                                                                                                                                                 │
+│ ❱  926 │   │   │   │   │   │   raise ImportError(err)                                                                                                                            │
+│    927 │   │   │   │   else:                                                                                                                                                     │
+│    928 │   │   │   │   │   err = dedent(                                                                                                                                         │
+│    929 │   │   │   │   │   │   """\                                                                                                                                              │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ───────────────────────────────────────────────────╮                                                                  │
+│ │               err = 'Bad git executable.\nThe git executable must be specified in one of the following'+633 │                                                                  │
+│ │             error = ['error', 'e', 'exception', 'raise', 'r', '2']                                          │                                                                  │
+│ │           has_git = False                                                                                   │                                                                  │
+│ │              mode = 'raise'                                                                                 │                                                                  │
+│ │           new_git = 'git'                                                                                   │                                                                  │
+│ │           old_git = None                                                                                    │                                                                  │
+│ │ old_refresh_token = <object object at 0x0000022AF0D81FE0>                                                   │                                                                  │
+│ │              path = None                                                                                    │                                                                  │
+│ │             quiet = ['quiet', 'q', 'silence', 's', 'silent', 'none', 'n', '0']                              │                                                                  │
+│ │              warn = ['warn', 'w', 'warning', 'log', 'l', '1']                                               │                                                                  │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ImportError: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+
+
+The above exception was the direct cause of the following exception:
+
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ D:\android_project\.venv\Lib\site-packages\briefcase\integrations\git.py:40 in verify_install                                                                                    │
+│                                                                                                                                                                                  │
+│   37 │   │                                                                                    ╭─────────────────────────────────── locals ────────────────────────────────────╮  │
+│   38 │   │   # Check whether the git executable could be imported.                            │ kwargs = {'app': None}                                                        │  │
+│   39 │   │   try:                                                                             │  tools = <briefcase.integrations.base.ToolCache object at 0x0000022AF502DA90> │  │
+│ ❱ 40 │   │   │   import git                                                                   ╰───────────────────────────────────────────────────────────────────────────────╯  │
+│   41 │   │   except ImportError as e:  # pragma: no cover                                                                                                                        │
+│   42 │   │   │   # macOS provides git as part of the Xcode command line tools,                                                                                                   │
+│   43 │   │   │   # and also hijacks /usr/bin/git with a trigger that prompts the                                                                                                 │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\git\__init__.py:298 in <module>                                                                                                       │
+│                                                                                                                                                                                  │
+│   295 try:                                                                                                                                                                       │
+│   296 │   refresh()                                                                                                                                                              │
+│   297 except Exception as _exc:                                                                                                                                                  │
+│ ❱ 298 │   raise ImportError(f"Failed to initialize: {_exc}") from _exc                                                                                                           │
+│   299                                                                                                                                                                            │
+│   300 # } END initialize git executable path                                                                                                                                     │
+│   301                                                                                                                                                                            │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────╮                                                   │
+│ │           cmd = <module 'git.cmd' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\cmd.py'>                      │                                                   │
+│ │        compat = <module 'git.compat' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\compat.py'>                │                                                   │
+│ │        config = <module 'git.config' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\config.py'>                │                                                   │
+│ │            db = <module 'git.db' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\db.py'>                        │                                                   │
+│ │          diff = <module 'git.diff' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\diff.py'>                    │                                                   │
+│ │           exc = <module 'git.exc' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\exc.py'>                      │                                                   │
+│ │        GIT_OK = False                                                                                                      │                                                   │
+│ │         INDEX = <DiffConstants.INDEX: 2>                                                                                   │                                                   │
+│ │         index = <module 'git.index' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\index\\__init__.py'>        │                                                   │
+│ │          List = typing.List                                                                                                │                                                   │
+│ │     NULL_TREE = <DiffConstants.NULL_TREE: 1>                                                                               │                                                   │
+│ │       objects = <module 'git.objects' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\objects\\__init__.py'>    │                                                   │
+│ │      Optional = typing.Optional                                                                                            │                                                   │
+│ │      PathLike = str | ForwardRef('os.PathLike[str]')                                                                       │                                                   │
+│ │          refs = <module 'git.refs' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\refs\\__init__.py'>          │                                                   │
+│ │        remote = <module 'git.remote' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\remote.py'>                │                                                   │
+│ │          repo = <module 'git.repo' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\repo\\__init__.py'>          │                                                   │
+│ │      Sequence = typing.Sequence                                                                                            │                                                   │
+│ │         Tuple = typing.Tuple                                                                                               │                                                   │
+│ │ TYPE_CHECKING = False                                                                                                      │                                                   │
+│ │         types = <module 'git.types' from 'D:\\android_project\\.venv\\Lib\\site-packages\\git\\types.py'>                  │                                                   │
+│ │      warnings = <module 'warnings' from 'C:\\Users\\ivani\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\warnings.py'> │                                                   │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ImportError: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+
+
+The above exception was the direct cause of the following exception:
+
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ D:\android_project\.venv\Lib\site-packages\briefcase\__main__.py:27 in main                                                                                                      │
+│                                                                                                                                                                                  │
+│   24 │   │   │   Path.cwd() / "pyproject.toml",                                                                                                                                  │
+│   25 │   │   │   overrides=overrides,                                                                                                                                            │
+│   26 │   │   )                                                                                                                                                                   │
+│ ❱ 27 │   │   command(**options)                                                                                                                                                  │
+│   28 │   except HelpText as e:                                                                                                                                                   │
+│   29 │   │   console.info()                                                                                                                                                      │
+│   30 │   │   console.info(str(e))                                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────────────────────────────╮ │
+│ │       command = <briefcase.platforms.android.gradle.GradleUpdateCommand object at 0x0000022AF502D2B0>                                                                        │ │
+│ │       console = <briefcase.console.Console object at 0x0000022AF4ED7770>                                                                                                     │ │
+│ │             e = BriefcaseCommandError('Briefcase requires git, but it is not installed (or is not on your PATH). Visit:\n\n    https://git-scm.com/\n\nto download and       │ │
+│ │                 install git manually.\n\nIf you have installed git recently and are still getting this error, you may\nneed to restart your terminal session.\n')            │ │
+│ │ extra_cmdline = []                                                                                                                                                           │ │
+│ │       options = {'update_requirements': False, 'update_support': False, 'update_stub': False, 'update_resources': False, 'test_mode': False, 'debugger': None}               │ │
+│ │     overrides = {}                                                                                                                                                           │ │
+│ │        result = 200                                                                                                                                                          │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\commands\update.py:134 in __call__                                                                                          │
+│                                                                                                                                                                                  │
+│   131 │   │                                                                                                                                                                      │
+│   132 │   │   # Confirm host compatibility, that all required tools are available,                                                                                               │
+│   133 │   │   # and that the app configuration is finalized.                                                                                                                     │
+│ ❱ 134 │   │   finalized_apps = self.finalize(                                                                                                                                    │
+│   135 │   │   │   apps=apps_to_update.values(),                                                                                                                                  │
+│   136 │   │   │   test_mode=test_mode,                                                                                                                                           │
+│   137 │   │   │   debugger=debugger,                                                                                                                                             │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ───────────────────────────────────────────────────╮                                                                  │
+│ │                 app = None                                                                                  │                                                                  │
+│ │            app_name = None                                                                                  │                                                                  │
+│ │      apps_to_update = {'route_calculator': <com.example.route-calculator v0.1.1 DraftAppConfig>}            │                                                                  │
+│ │            debugger = None                                                                                  │                                                                  │
+│ │             options = {}                                                                                    │                                                                  │
+│ │                self = <briefcase.platforms.android.gradle.GradleUpdateCommand object at 0x0000022AF502D2B0> │                                                                  │
+│ │           test_mode = False                                                                                 │                                                                  │
+│ │ update_requirements = False                                                                                 │                                                                  │
+│ │    update_resources = False                                                                                 │                                                                  │
+│ │         update_stub = False                                                                                 │                                                                  │
+│ │      update_support = False                                                                                 │                                                                  │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                  │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\commands\base.py:826 in finalize                                                                                            │
+│                                                                                                                                                                                  │
+│    823 │   │   :returns: A dict mapping app name to finalized app configs.                                                                                                       │
+│    824 │   │   """                                                                                                                                                               │
+│    825 │   │   self.verify_host()                                                                                                                                                │
+│ ❱  826 │   │   self.verify_tools()                                                                                                                                               │
+│    827 │   │                                                                                                                                                                     │
+│    828 │   │   finalized: dict[str, FinalizedAppConfig] = {}                                                                                                                     │
+│    829 │   │   for app in apps:                                                                                                                                                  │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────────── locals ────────────────────────────────────────────────╮                                                                        │
+│ │          apps = dict_values([<com.example.route-calculator v0.1.1 DraftAppConfig>])                   │                                                                        │
+│ │      debugger = None                                                                                  │                                                                        │
+│ │ debugger_host = None                                                                                  │                                                                        │
+│ │ debugger_port = None                                                                                  │                                                                        │
+│ │          self = <briefcase.platforms.android.gradle.GradleUpdateCommand object at 0x0000022AF502D2B0> │                                                                        │
+│ │     test_mode = False                                                                                 │                                                                        │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                        │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\platforms\android\gradle.py:160 in verify_tools                                                                             │
+│                                                                                                                                                                                  │
+│   157 │   def verify_tools(self):                                                                                                                                                │
+│   158 │   │   """Verify that the Android APK tools in `briefcase` will operate on this system,                                                                                   │
+│   159 │   │   downloading tools as needed."""                                                                                                                                    │
+│ ❱ 160 │   │   super().verify_tools()                                                                                                                                             │
+│   161 │   │   AndroidSDK.verify(tools=self.tools)                                                                                                                                │
+│   162 │   │   if not self.is_clone:                                                                                                                                              │
+│   163 │   │   │   self.console.add_log_file_extra(self.tools.android_sdk.list_packages)                                                                                          │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────── locals ───────────────────────────────────────────╮                                                                                 │
+│ │ self = <briefcase.platforms.android.gradle.GradleUpdateCommand object at 0x0000022AF502D2B0> │                                                                                 │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────╯                                                                                 │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\commands\create.py:1066 in verify_tools                                                                                     │
+│                                                                                                                                                                                  │
+│   1063 │   │   Raises MissingToolException if a required system tool is missing.                                                                                                 │
+│   1064 │   │   """                                                                                                                                                               │
+│   1065 │   │   super().verify_tools()                                                                                                                                            │
+│ ❱ 1066 │   │   Git.verify(tools=self.tools)                                                                                                                                      │
+│   1067 │                                                                                                                                                                         │
+│   1068 │   def verify_app_tools(self, app: FinalizedAppConfig):                                                                                                                  │
+│   1069 │   │   """Verify that tools needed to run the command for this app exist."""                                                                                             │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────── locals ───────────────────────────────────────────╮                                                                                 │
+│ │ self = <briefcase.platforms.android.gradle.GradleUpdateCommand object at 0x0000022AF502D2B0> │                                                                                 │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────╯                                                                                 │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\integrations\base.py:81 in verify                                                                                           │
+│                                                                                                                                                                                  │
+│    78 │   ) -> Self:                                                                           ╭─────────────────────────────────── locals ────────────────────────────────────╮ │
+│    79 │   │   """Confirm the tool is available and usable on the host platform."""             │    app = None                                                                 │ │
+│    80 │   │   cls.verify_host(tools=tools)                                                     │ kwargs = {}                                                                   │ │
+│ ❱  81 │   │   tool = cls.verify_install(tools=tools, app=app, **kwargs)                        │  tools = <briefcase.integrations.base.ToolCache object at 0x0000022AF502DA90> │ │
+│    82 │   │   return tool                                                                      ╰───────────────────────────────────────────────────────────────────────────────╯ │
+│    83 │                                                                                                                                                                          │
+│    84 │   @classmethod                                                                                                                                                           │
+│                                                                                                                                                                                  │
+│ D:\android_project\.venv\Lib\site-packages\briefcase\integrations\git.py:65 in verify_install                                                                                    │
+│                                                                                                                                                                                  │
+│   62 │   │   │   │   ) from e                                                                 ╭─────────────────────────────────── locals ────────────────────────────────────╮  │
+│   63 │   │   │                                                                                │ kwargs = {'app': None}                                                        │  │
+│   64 │   │   │   else:                                                                        │  tools = <briefcase.integrations.base.ToolCache object at 0x0000022AF502DA90> │  │
+│ ❱ 65 │   │   │   │   raise BriefcaseCommandError(                                             ╰───────────────────────────────────────────────────────────────────────────────╯  │
+│   66 │   │   │   │   │   f"""\                                                                                                                                                   │
+│   67 Briefcase requires git, but it is not installed (or is not on your PATH). Visit:                                                                                            │
+│   68                                                                                                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+BriefcaseCommandError: Briefcase requires git, but it is not installed (or is not on your PATH). Visit:
+
+    https://git-scm.com/
+
+to download and install git manually.
+
+If you have installed git recently and are still getting this error, you may
+need to restart your terminal session.
+
